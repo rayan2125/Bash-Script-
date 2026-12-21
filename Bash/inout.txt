@@ -1,0 +1,19 @@
+#!/bin/bash 
+
+read -rp "Enter your name :" name 
+ if [[ -z "$name" ]]; then 
+   echo "Name cannot be empty"
+    exit 1 
+ fi
+
+if [[ -f user.txt ]] ; then 
+ echo "user.txt exits, adding name... "
+ else 
+echo "user.txt not found it , creating it... "
+fi 
+echo "$name" >> user.txt
+echo "---- All Users -----"
+cat user.txt 
+
+ 
+
